@@ -1,0 +1,31 @@
+test_binary_ev (test_core.CoreTests.test_binary_ev) ... ok
+test_break_even (test_core.CoreTests.test_break_even) ... ok
+test_brier (test_core.CoreTests.test_brier) ... ok
+test_btts (test_core.CoreTests.test_btts) ... ok
+test_clv (test_core.CoreTests.test_clv) ... ok
+test_full_loss (test_core.CoreTests.test_full_loss) ... ok
+test_full_win (test_core.CoreTests.test_full_win) ... ok
+test_half (test_core.CoreTests.test_half) ... ok
+test_half_loss (test_core.CoreTests.test_half_loss) ... ok
+test_half_win (test_core.CoreTests.test_half_win) ... ok
+test_infinite_loss (test_core.CoreTests.test_infinite_loss) ... ok
+test_invalid_probs (test_core.CoreTests.test_invalid_probs) ... ok
+test_labels (test_core.CoreTests.test_labels) ... ok
+test_log_loss (test_core.CoreTests.test_log_loss) ... ok
+test_missing_probs (test_core.CoreTests.test_missing_probs) ... ok
+test_nan (test_core.CoreTests.test_nan) ... ok
+test_negative_rate (test_core.CoreTests.test_negative_rate) ... ok
+test_no_vig (test_core.CoreTests.test_no_vig) ... ok
+test_odds (test_core.CoreTests.test_odds) ... ok
+test_perfect_loss (test_core.CoreTests.test_perfect_loss) ... ok
+test_poisson_analytic (test_core.CoreTests.test_poisson_analytic) ... ok
+test_poisson_zero (test_core.CoreTests.test_poisson_zero) ... ok
+test_symmetry (test_core.CoreTests.test_symmetry) ... ok
+test_tail (test_core.CoreTests.test_tail) ... ok
+test_void (test_core.CoreTests.test_void) ... ok
+test_void_payout (test_core.CoreTests.test_void_payout) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 0.001s
+
+OK
